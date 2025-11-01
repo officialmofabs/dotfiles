@@ -1,3 +1,4 @@
+# File: .config/starship.toml
 # ~/.config/starship.toml
 
 add_newline = false
